@@ -4,12 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PR Streak Rankings</title>
-<meta name="description" content="Longest streaks of consecutive competitions with a personal record, for every WCA competitor. Look up anyone, see rankings, and who is competing next.">
-<meta name="theme-color" content="#0e1116">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blake's Sites">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="PR Streaks">
-<link rel="manifest" href="data/manifest.webmanifest">
-<link rel="apple-touch-icon" href="data/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {}));</script>
+<meta name="description" content="Longest streaks of consecutive competitions with a personal record, for every WCA competitor. Look up anyone, see rankings, and who is competing next.">
 <link rel="icon" type="image/png" href="data/icon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PR Streak Rankings">
@@ -172,10 +175,16 @@
   .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .note { color: var(--muted); font-size: .8rem; margin-top: 22px; }
   .note a { color: var(--accent); }
+  .appnav { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 13px; font-weight: 600; margin: 0 0 12px; }
+  .appnav a { color: var(--muted); text-decoration: none; }
+  .appnav a:hover { color: var(--accent); }
+  .appnav a[aria-current] { color: var(--accent); }
+  .appnav .home { color: var(--text); margin-right: auto; }
 </style>
 </head>
 <body>
 <div class="wrap">
+  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/pr-streaks/" aria-current="page">Streaks</a><a href="/ideal-averages/">Averages</a><a href="/cubing-ranks/">Ranks</a><a href="/cubing-wrapped/">Wrapped</a></nav>
   <h1>PR Streak Rankings</h1>
   <p class="sub">Longest streak of consecutive competitions with a personal record, for every WCA competitor.</p>
 
