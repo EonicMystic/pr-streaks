@@ -69,15 +69,23 @@ jobs:
               && echo "Saved a copy for quick runs" || echo "Could not save a copy for quick runs"
           fi
 
+      # The site still deploys if saving the snapshot fails (the next day's run saves it).
       - name: Save history snapshots
+        continue-on-error: true
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git rm -r -q --ignore-unmatch data
           git add history
-          git diff --cached --quiet || git commit -m "Update history"
-          git pull --rebase -q origin main
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Update history"
+          # GitHub sometimes refuses a push for a moment; try a few times before giving up.
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push && exit 0
+            echo "Push failed (try $i of 5), trying again in $((i * 15)) seconds"
+            sleep $((i * 15))
+          done
+          exit 1
 
       - name: Check the site folder
         run: |
