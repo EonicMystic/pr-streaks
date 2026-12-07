@@ -8,16 +8,16 @@ wca_id,name,country,streak
 2015PAVE01,Daniel Pavelich,USA,65
 2012HAML01,Francisco Hamlin,Argentina,63
 2019VILL03,Brandon Villadolid,USA,61
+2022OBRA01,Marko Obradović,Slovenia,60
 2017WRIG03,Evan Wright,USA,59
 2022JAME02,Greyson James,USA,59
-2022OBRA01,Marko Obradović,Slovenia,59
 2014RUIZ10,Kevin Arturo Huamán Ruiz,Peru,55
 2015HERN17,Artur Miralles Hernàndez,Spain,55
 2023ABAR02,Karl Abarquez,Philippines,55
 2022FIOL01,Krystian Fiołek,Poland,54
 2017CRET01,Jules Créteur,France,53
-2024VASI03,Ville Vasilis,Sweden,52
-2022VIDE03,Ian Videfrost,Sweden,51
+2024VASI03,Ville Vasilis,Sweden,53
+2022VIDE03,Ian Videfrost,Sweden,52
 2006GOTT01,Michael Gottlieb,USA,50
 2018WEYE01,Peter Weyers,USA,50
 2022OLSE07,Nilias Samuel Olsen,Denmark,50
@@ -26,8 +26,9 @@ wca_id,name,country,streak
 2018KEEN02,Joel Keenan,United Kingdom,48
 2021SUSL01,Natan Suslowicz,Poland,48
 2022SAND01,Josh Sanderson,USA,48
+2022MCGR02,Hugo McGrath,Ireland,48
 2023HANN13,Ahti Isohanni,Finland,48
-2022MCGR02,Hugo McGrath,Ireland,47
+2022YEEB01,Brandon Yee,USA,46
 2023SHEL01,Liam Sheldon,USA,46
 2014BLOC01,Josh Bloch,USA,45
 2017TIKK01,Hargun Singh Tikku,India,45
@@ -36,18 +37,17 @@ wca_id,name,country,streak
 2022SHAR23,Connor Sharpe,Australia,45
 2022LEON11,Lucius Leong,Australia,45
 2022LYON01,Amos Lyons,USA,45
-2022YEEB01,Brandon Yee,USA,45
+2021COUR01,Xavier Courteau-Laing,New Zealand,44
 2022CHIU06,Daniel Chiu,Hong Kong,44
 2023WITT03,Marcus Gottorp Wittendorff,Denmark,44
 2024HUNT04,Scott Hunter,United Kingdom,44
 2017BYLB01,Blake Byl,USA,43
-2021COUR01,Xavier Courteau-Laing,New Zealand,43
+2021HARR02,Joel Harrop,Australia,43
 2021MICH03,Radosław Michałek,Poland,43
+2021BACK01,Jack Larsson Backsell,Sweden,43
 2023FARR02,Chase Farrell,USA,43
 2017MOTI02,Mikas Motiejuitis,Lithuania,42
-2019KHAN08,Mahdi Khan,Finland,42
-2021HARR02,Joel Harrop,Australia,42
-2021BACK01,Jack Larsson Backsell,Sweden,42
+2022IVAN02,Bruno Ivančić,Croatia,42
 2022WIGI01,Benjamin Wiginton,USA,42
 2022OSTA01,Julian Ostadal,Austria,42
 2023GOUD01,Hugo Goudriaan,Netherlands,42
@@ -55,12 +55,12 @@ wca_id,name,country,streak
 2016BROO08,Owen Brooks,USA,41
 2018LIAN10,Ephraim Lim Shao Liang (林绍良),Malaysia,41
 2021ZHAN52,Martin Zhang (张镐轩),China,41
-2022IVAN02,Bruno Ivančić,Croatia,41
 2022LESC02,Sebastiano Leschiutta,Italy,41
 2023LITM01,Clara Litman,USA,41
 2023LIUK02,Kevin Liu,USA,41
 2016LAUR01,Linus Laurén,Finland,40
 2016SUBI01,Erik Subirats,Spain,40
+2022CUNN04,Thomas Michael Seán Cunningham,Ireland,40
 2022KHAN53,Yoel Khanin,Israel,40
 2024KIMJ14,Julian Kim,USA,40
 2015KNOL01,Samuel Knoll,USA,39
@@ -68,7 +68,6 @@ wca_id,name,country,streak
 2019EDWA01,Ben Edwards,USA,39
 2022LEWI07,Jackson Lewis,USA,39
 2022DOYL03,Shawn Doyle,USA,39
-2022CUNN04,Thomas Michael Seán Cunningham,Ireland,39
 2022JAHA03,Alim Jahangırov,Turkey,39
 2023TANG15,Enoch Tangprasittipol,Thailand,39
 2016HORV04,Mihály Horváth,Hungary,38
@@ -79,7 +78,9 @@ wca_id,name,country,streak
 2022RICH02,Oliver Richards,United Kingdom,38
 2022YILD01,Toprak Berva Yıldırım,Turkey,38
 2022CARE01,Edward Carew-Jones,United Kingdom,38
+2022GODE02,Shvant Gode,USA,38
 2022SPEA04,Henry Spear,USA,38
+2023MARA10,Stephanie Rose Martin,Ireland,38
 2024GARC06,Lucía González Garcia-Moya,Spain,38
 2016BARO02,Kaiden Alexander Carvajal Baron,Colombia,37
 2016SUGO01,Elliott Yahya Sugondo,Indonesia,37
@@ -92,12 +93,12 @@ wca_id,name,country,streak
 2022PINO01,Diego Garcia Pino,Spain,37
 2022LEEB01,Beth Lee,Singapore,37
 2022CHAN39,Basile Chandon,France,37
-2022GODE02,Shvant Gode,USA,37
 2022PHIF01,Zhai Phifer,USA,37
 2023DOKI01,Hlib Dokiienko (Гліб Докієнко),Ukraine,37
+2023YANY01,Yechen Yan (颜叶辰),China,37
 2023ZETT02,Lilian Zetterman,Sweden,37
-2023MARA10,Stephanie Rose Martin,Ireland,37
 2023ARCA03,Brett Tuncer Arcan,Switzerland,37
+2024TSAO01,Tyler Lindow Tsao,USA,37
 2024MONT17,Ignacio Montilla,USA,37
 2013LINC02,Chengzhang Lin (林成璋),China,36
 2014LEES01,Sooho Lee (이수호),Korea,36
@@ -105,8 +106,7 @@ wca_id,name,country,streak
 2018FOWL03,Braxton Lee Fowler,USA,36
 2022LUCA01,Alfred Anthony Riise Lucas,Denmark,36
 2022KERG01,Témi Kergastel,France,36
-2023YANY01,Yechen Yan (颜叶辰),China,36
-2024TSAO01,Tyler Lindow Tsao,USA,36
+2022KENN12,Deasúin Kenny,Ireland,36
 2013GAWA01,Abhi Gawande,India,35
 2017MEND12,José María Hernández Mendieta,Mexico,35
 2017YINX01,Xingkai Yin (尹星凯),China,35
@@ -118,8 +118,8 @@ wca_id,name,country,streak
 2019LAUR04,Jakob Foged Lauritzen,Denmark,35
 2021LIMM01,Moses Limmer,New Zealand,35
 2021GALI02,Carlo Galimberti,Italy,35
-2022KENN12,Deasúin Kenny,Ireland,35
 2022THRE02,Samuel Threlkeld,USA,35
+2023REDD01,Nirmal Reddy,India,35
 2023STRY02,Anja Strydom,South Africa,35
 2024SYSA01,Maksymilian Sysak,Poland,35
 2012KABI01,Shubhayan Kabir,India,34
@@ -139,13 +139,14 @@ wca_id,name,country,streak
 2022WINT09,Daniel Winterberg,USA,34
 2022HERN21,León Fernández Hernández,Argentina,34
 2022COST12,Sebastian Costa,United Kingdom,34
-2023REDD01,Nirmal Reddy,India,34
 2023PODO02,Dominik Podolak,Poland,34
 2024FIGU06,Nur Navarro Figueras,Spain,34
 2015FAVA01,Alessandro Fava,Italy,33
+2015PUGA01,Sascha Pugar,Canada,33
 2016SUAM01,Maverick Sua,Philippines,33
 2017VILL42,Claudio Andre Gomez Villca,Bolivia,33
 2017RAGA02,Yusuf Ragab,USA,33
+2018SCHU16,Linus Schukraft,Germany,33
 2019MAGN03,Morris Magnusson,Sweden,33
 2022BELL01,Josiah Bell,USA,33
 2022HADZ01,Victor Hadzhibeev,Bulgaria,33
@@ -154,16 +155,15 @@ wca_id,name,country,streak
 2022RADO03,Gabriel Radosz,Poland,33
 2022NEAC01,Sebastian Andrei Neacsu,Romania,33
 2023TRON03,Alexander Tronoff,Australia,33
-2023SWIA01,Mikołaj Świątek,Poland,33
+2023RUSS11,Kiary Roque Russo,Angola,33
 2024BELZ01,River Alvarran Belz,USA,33
 2024IDRO02,Juan José Latorre Idrobo,Colombia,33
-2015PUGA01,Sascha Pugar,Canada,32
 2016HERN05,Daniele Vanoli Hernández,Spain,32
 2017ALFA02,Justin Alfaro,USA,32
 2017KORH01,Lauri Korhonen,Finland,32
-2018SCHU16,Linus Schukraft,Germany,32
 2019CHEN13,Jolina Chen,Australia,32
 2019JIME10,Aurelio Sanchez Jimenez,Spain,32
+2022RUIZ03,Felipe Santamaría Ruiz,Venezuela,32
 2022JARR01,James Jarrett,United Kingdom,32
 2022TILA01,Eashan Tilaye,USA,32
 2022MIHO01,Thomas Miholic,Germany,32
@@ -173,8 +173,6 @@ wca_id,name,country,streak
 2022PETR17,Marlo Petrola,USA,32
 2023MORA20,Tiago Morais,Portugal,32
 2023VILL48,Arabel•la Puig Villacorta,Spain,32
-2023VIDA12,Gustavo Mendes Vidal,Brazil,32
-2023RUSS11,Kiary Roque Russo,Angola,32
 2024GUEV01,Cristian Castellanos Guevara,Colombia,32
 2011SIMC01,Noah Simcox,USA,31
 2017LIXI03,Xinyu Li (李欣宇),China,31
@@ -190,8 +188,9 @@ wca_id,name,country,streak
 2022CHAN02,Tzu-Yang Chang (張子洋),Taiwan,31
 2022IDZE01,Renske Idzenga,Netherlands,31
 2022OLEA01,Liam O'Leary,USA,31
-2022RUIZ03,Felipe Santamaría Ruiz,Venezuela,31
 2022HAZR01,Imran Hazrin-Tan,Singapore,31
+2022KIEL01,Tommy Kiely,United Kingdom,31
+2022DAWS04,Wilson Dawson,USA,31
 2022STOI02,Victor Anton Stoica,Romania,31
 2022COOP04,Albie Cooper,United Kingdom,31
 2022SAWA01,Liam Sawade,Australia,31
@@ -205,6 +204,7 @@ wca_id,name,country,streak
 2023KAMO04,Tanaphat Kamonvichien (ธนภัทร กมลวิเชียร),Thailand,31
 2023KATA05,Trishan Reddy Katamreddy,USA,31
 2023GALL30,Valérie Le Gall,France,31
+2024BURD04,Joshua Burdick,USA,31
 2009FLUG01,Andres Flügel,Germany,30
 2009DROS01,Tobias Droste,Germany,30
 2012SANG02,Rishabh Sanghavi,India,30
@@ -212,6 +212,7 @@ wca_id,name,country,streak
 2015KUZI01,Mikhail Kuzin,Russia,30
 2016DING05,Tianping Ding (丁天平),China,30
 2017FLOR18,Luis Flores,Bolivia,30
+2017RAJI01,Ananthan Rajiv,India,30
 2018TORS01,Tor Torstensson,Sweden,30
 2018DATE01,Yuto Date (伊達優人),Japan,30
 2018CROU02,Sylvia Crouch,USA,30
@@ -221,9 +222,9 @@ wca_id,name,country,streak
 2022VARE01,Dmytro Vareniuk,Ukraine,30
 2022FERI01,Isaiah Benedict S. Feria,Philippines,30
 2022OGLO01,Aleksejs Oglobļins,Latvia,30
-2022KIEL01,Tommy Kiely,United Kingdom,30
-2022DAWS04,Wilson Dawson,USA,30
+2022VEDA01,Halvard Thoen Vedå,Norway,30
 2022COIM02,Rémi Coimbra,France,30
+2022STOI03,Tudor Petru Stoica,Romania,30
 2022STEF09,Romain Stefan,France,30
 2022KIMS12,Siwoo Kim,Korea,30
 2022VENK14,Anish Venkataraman,USA,30
@@ -233,6 +234,5 @@ wca_id,name,country,streak
 2023BELT03,Miguel Angel Zamorano Beltran,Mexico,30
 2023HELD02,Ludvig Held,Sweden,30
 2023GOOI01,Stijn de Gooijer,Netherlands,30
-2023RAOA04,Anshul Badami Rao,India,30
 2024RAGH02,Devin Raghu,Canada,30
-2024BURD04,Joshua Burdick,USA,30
+2024KLIA01,Kfir Kliakhandler,USA,30
